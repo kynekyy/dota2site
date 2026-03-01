@@ -1,0 +1,80 @@
+body {
+    background-color: #0d0e12;
+    color: white;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding-bottom: 50px;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+h1 {
+    font-size: 3em;
+    margin: 0;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+.highlight {
+    color: #ff4433;
+    text-shadow: 0 0 15px rgba(255, 68, 51, 0.5);
+}
+
+.subtitle {
+    color: #80858a;
+    font-size: 1.2em;
+    text-transform: lowercase;
+    margin-top: 10px;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+/* Сетка блоков на весь экран */
+.hero-grid {
+    display: grid;
+    /* Колонки будут подстраиваться сами: минимум 250px, максимум - делят место поровну */
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 10px;
+    padding: 10px;
+    max-width: 100%; /* Занимает всю ширину */
+}
+
+.hero-block {
+    position: relative;
+    height: 180px; /* Фиксированная высота для аккуратных блоков */
+    overflow: hidden;
+    border: 2px solid #23272b;
+    transition: 0.3s;
+}
+
+.hero-block img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Фото не растягивается, а обрезается под блок */
+    transition: transform 0.5s;
+}
+
+.hero-block:hover {
+    border-color: #ff4433;
+    box-shadow: 0 0 20px rgba(255, 68, 51, 0.3);
+    z-index: 10;
+}
+
+.hero-block:hover img {
+    transform: scale(1.1); /* Эффект приближения при наведении */
+}
+
+.hero-name {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(transparent, rgba(0,0,0,0.9));
+    padding: 20px 10px 10px;
+    font-size: 1.1em;
+    font-weight: bold;
+    text-transform: uppercase;
+}
